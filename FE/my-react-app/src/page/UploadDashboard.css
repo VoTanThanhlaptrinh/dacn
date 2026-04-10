@@ -1,0 +1,266 @@
+/* =========================================
+   UPLOAD PAGE SPECIFIC STYLES
+   ========================================= */
+.main-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.main-subtitle {
+  margin-top: 8px;
+  color: #64748b;
+  max-width: 720px;
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.dropzone-card,
+.queue-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Khu vực kéo thả --- */
+.dropzone-card {
+  border: 2px dashed #cbd5e1;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.dropzone-card.drag-active {
+  border-color: #003d73;
+  background: #f1f5f9;
+}
+
+.dropzone-card h3 {
+  margin: 16px 0 8px;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.dropzone-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.dropzone-card .muted {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.upload-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  color: #003d73;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+}
+
+.type-pills {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.type-pills span {
+  background: #f1f5f9;
+  color: #003d73;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.hidden-file-input {
+  display: none;
+}
+
+/* --- Danh sách Queue --- */
+.queue-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.queue-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.queue-head h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.badge {
+  background: #f1f5f9;
+  color: #003d73;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.queue-item {
+  display: grid;
+  grid-template-columns: 44px 1fr 24px;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.queue-empty {
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 24px 12px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.file-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.file-icon.pdf { background: #ef4444; }
+.file-icon.doc { background: #3b82f6; }
+.file-icon.xls { background: #10b981; }
+
+.queue-meta strong {
+  display: block;
+  font-size: 14px;
+  color: #1e293b;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 250px;
+}
+
+.queue-meta p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.progress-track {
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.progress-track span {
+  display: block;
+  height: 100%;
+  background: #003d73;
+  transition: width 0.3s ease;
+}
+
+.remove-btn {
+  border: 0;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+}
+
+.remove-btn:hover {
+  background: #f1f5f9;
+  color: #ef4444;
+}
+
+.queue-footer {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.queue-footer p {
+  margin: 0 0 16px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.queue-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* --- Buttons --- */
+.btn-upload-primary {
+  border: 0;
+  background: #003d73;
+  color: white;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.btn-upload-primary:hover {
+  background: #002d57;
+}
+
+.btn-ghost {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  border-radius: 8px;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.btn-ghost:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+/* Responsive cơ bản cho màn hình nhỏ */
+@media (max-width: 1024px) {
+  .upload-grid {
+    grid-template-columns: 1fr;
+  }
+}
